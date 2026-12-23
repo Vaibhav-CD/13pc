@@ -36,7 +36,7 @@ int main(){
             }
         }
         if(len>=k){
-            ll x=len-k+1;g
+            ll x=len-k+1;
             ans+=x*(x+1)/2;
         }
         cout<<ans<<'\n';
